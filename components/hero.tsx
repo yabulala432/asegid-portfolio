@@ -32,7 +32,7 @@ export default function Hero({ setActiveSection }: HeroProps) {
 
       <div className="max-w-4xl mx-auto text-center z-10 animate-slide-in-left">
         <div className="mb-6">
-          <h1 className="text-5xl md:text-7xl font-bold mb-4 bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent">
+          <h1 className="text-5xl md:text-7xl font-bold mb-4 bg-linear-to-r from-primary via-accent to-primary bg-clip-text text-transparent">
             Asegid Leweyehu
           </h1>
           <p className="text-2xl md:text-3xl text-primary font-semibold h-12">
@@ -42,14 +42,14 @@ export default function Hero({ setActiveSection }: HeroProps) {
         </div>
 
         <p className="text-lg md:text-xl text-foreground/80 mb-8 max-w-2xl mx-auto leading-relaxed">
-          Recent graduate with expertise in networking, system administration, and IT infrastructure. Passionate about
+          Computer Engineer with expertise in networking, system administration, and IT infrastructure. Passionate about
           implementing cutting-edge technologies and solving complex technical challenges.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
           <button
             onClick={() => setActiveSection("projects")}
-            className="px-8 py-3 bg-gradient-to-r from-primary to-accent text-primary-foreground font-semibold rounded-lg hover:shadow-lg hover:shadow-primary/50 transition-all duration-300 transform hover:scale-105"
+            className="px-8 py-3 bg-linear-to-r from-primary to-accent text-primary-foreground font-semibold rounded-lg hover:shadow-lg hover:shadow-primary/50 transition-all duration-300 transform hover:scale-105"
           >
             View My Work
           </button>
